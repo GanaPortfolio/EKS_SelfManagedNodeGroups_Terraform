@@ -1,0 +1,10 @@
+variable "cluster_name" {}
+variable "eks_cluster_role" {}
+variable "eks_cluster_policy" {}
+variable "subnet_id" {}
+variable "iam_instance_profile" {}
+variable "keypair" {}
+variable "des_cap" {}
+variable "min" {}
+variable "max" {}
+variable "instance_type" {}

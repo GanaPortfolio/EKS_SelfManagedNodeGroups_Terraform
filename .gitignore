@@ -1,0 +1,25 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Local vars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*~
+*.iml
+
+
+# OS
+.DS_Store
+Thumbs.db
+
